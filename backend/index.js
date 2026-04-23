@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const FILE = "./it-d-ip-students.json";
+const FILE = "./ds_c_students.json";
 
 // helper functions
 const readData = () => {

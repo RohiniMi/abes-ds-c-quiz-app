@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API = "http://172.16.11.41:5000/students";
+const API = "https://abes-ds-c-quiz-app.onrender.com/students";
 
 export default function App() {
 
